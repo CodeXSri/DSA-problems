@@ -21,3 +21,23 @@ for i in range(len(array)):
         longest =   length
 
 print(longest)
+
+
+#2nd example
+array = [0, 1, 0, 0, 0, 1, 0]
+longest = 0
+for i in range(len(array)):
+  zeros = 0
+  ones = 0
+  for j in range(i, len(array)):
+    if array[j] == 0:
+      zeros += 1
+    else:
+      ones += 1
+
+    if zeros == ones:
+      length = j - i + 1
+      if length > longest:
+        longest =   length
+
+print(longest)
